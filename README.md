@@ -14,5 +14,5 @@ in the world using the free [Open-Meteo](https://open-meteo.com/) API.
 
 1. Clone the repo and enter the folder:
    ```bash
-   git clone https://github.com/[YOUR-USERNAME]/weather-cli.git
+   git clone https://github.com/[dalmaskiranga]/weather-cli.git
    cd weather-cli
