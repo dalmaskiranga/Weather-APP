@@ -5,5 +5,9 @@ params = {"name": "Nairobi", "count": 1}
 
 response = requests.get(url, params=params)
 
-print(response.status_code)
-print(response.json())
+data = response.json()
+place = data["results"][0]
+print("Name:", place["name"])
+print("Country:", place["country"])
+print("Latitude:", place["latitude"])
+print("Longitude:", place["longitude"])
